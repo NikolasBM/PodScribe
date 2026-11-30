@@ -1,5 +1,36 @@
 [
  {
+  "podcast": "how-i-ai",
+  "date": "2026-11-30",
+  "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+  "guests": null,
+  "format": "demo",
+  "level": 2,
+  "length": "00:32:20",
+  "categories": [
+   "design",
+   "marketing",
+   "models",
+   "agents"
+  ],
+  "featured": [
+   "Claude",
+   "Gemini",
+   "ChatPRD",
+   "Google Antigravity",
+   "Claude Opus"
+  ],
+  "mentioned": [
+   "GPT-6",
+   "OpenAI Codex",
+   "MCP",
+   "ElevenLabs",
+   "Figma"
+  ],
+  "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/My-AI-video-stack-5-workflows-with-Gemini-4-Neon-and-Claude-Opus-5-5-e3t1j1g",
+  "path": "transcripts/how-i-ai/2026-11-30 - My AI video stack- 5 workflows with Gemini 4 Neon and Claude Opus 5.5.md"
+ },
+ {
   "podcast": "lennys-podcast",
   "date": "2026-11-29",
   "title": "Coding is solved—now what do we do? | Simon Willison",
@@ -34,6 +65,31 @@
   ],
   "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
   "path": "transcripts/lennys-podcast/2026-11-29 - Coding is solved—now what do we do- - Simon Willison.md"
+ },
+ {
+  "podcast": "ai-daily-brief",
+  "date": "2026-11-29",
+  "title": "The Personal Software People Are Actually Building With AI",
+  "guests": null,
+  "format": "commentary",
+  "level": 1,
+  "length": "00:22:00",
+  "categories": [
+   "agents",
+   "coding",
+   "marketing"
+  ],
+  "featured": [
+   "Claude",
+   "Claude Code",
+   "multiplayer agents",
+   "agent harness"
+  ],
+  "mentioned": [
+   "OpenAI Codex"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-11-29",
+  "path": "transcripts/ai-daily-brief/2026-11-29 - The Personal Software People Are Actually Building With AI.md"
  },
  {
   "podcast": "practical-ai",
