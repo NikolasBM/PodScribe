@@ -1,5 +1,41 @@
 [
  {
+  "podcast": "lennys-podcast",
+  "date": "2026-11-29",
+  "title": "Coding is solved—now what do we do? | Simon Willison",
+  "guests": [
+   "Simon Willison"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:13:30",
+  "categories": [
+   "coding",
+   "work",
+   "agents",
+   "models"
+  ],
+  "featured": [
+   "Claude Fable",
+   "Anthropic",
+   "Claude",
+   "Claude Opus",
+   "Claude Code",
+   "vibe coding"
+  ],
+  "mentioned": [
+   "recursive self-improvement",
+   "ChatGPT",
+   "Claude Mythos",
+   "GPT-6",
+   "Gemini",
+   "open-weight models",
+   "Blender"
+  ],
+  "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+  "path": "transcripts/lennys-podcast/2026-11-29 - Coding is solved—now what do we do- - Simon Willison.md"
+ },
+ {
   "podcast": "practical-ai",
   "date": "2026-11-26",
   "title": "Humans in a Post-Human World",
