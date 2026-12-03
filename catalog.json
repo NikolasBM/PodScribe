@@ -1,5 +1,37 @@
 [
  {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-01",
+  "title": "OpenAI Says the Future Must Stay in Human Hands",
+  "guests": null,
+  "format": "news-analysis",
+  "level": 1,
+  "length": "00:30:00",
+  "categories": [
+   "safety-security",
+   "policy",
+   "consumer",
+   "agents"
+  ],
+  "featured": [
+   "OpenAI",
+   "Anthropic",
+   "Meta Muse",
+   "Pacing the Frontier"
+  ],
+  "mentioned": [
+   "Cursor",
+   "Perplexity",
+   "ChatGPT",
+   "Grok",
+   "open-weight models",
+   "Hugging Face incident",
+   "recursive self-improvement"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-01",
+  "path": "transcripts/ai-daily-brief/2026-12-01 - OpenAI Says the Future Must Stay in Human Hands.md"
+ },
+ {
   "podcast": "how-i-ai",
   "date": "2026-11-30",
   "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
