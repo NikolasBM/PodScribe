@@ -1,5 +1,52 @@
 [
  {
+  "podcast": "practical-ai",
+  "date": "2026-12-03",
+  "title": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
+  "guests": null,
+  "format": "tutorial",
+  "level": 2,
+  "length": "00:54:15",
+  "categories": [
+   "open-weights"
+  ],
+  "featured": [],
+  "mentioned": [],
+  "url": "https://share.transistor.fm/s/1d32ae52",
+  "path": "transcripts/practical-ai/2026-12-03 - AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party.md"
+ },
+ {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-02",
+  "title": "Bezos Is Back With America’s Best Open AI Model",
+  "guests": null,
+  "format": "news-analysis",
+  "level": 2,
+  "length": "00:30:00",
+  "categories": [
+   "models",
+   "open-weights",
+   "policy",
+   "funding-markets"
+  ],
+  "featured": [
+   "Amazon",
+   "OpenAI",
+   "Nvidia",
+   "Meta Muse",
+   "open-weight models"
+  ],
+  "mentioned": [
+   "Kimi",
+   "GLM",
+   "Claude Fable",
+   "Gemini",
+   "GPT-6"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-02",
+  "path": "transcripts/ai-daily-brief/2026-12-02 - Bezos Is Back With America’s Best Open AI Model.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-12-01",
   "title": "OpenAI Says the Future Must Stay in Human Hands",
