@@ -17,6 +17,40 @@
  },
  {
   "podcast": "ai-daily-brief",
+  "date": "2026-12-03",
+  "title": "Why OpenAI and Anthropic Must Release Their Secret Models",
+  "guests": null,
+  "format": "news-analysis",
+  "level": 1,
+  "length": "00:34:00",
+  "categories": [
+   "safety-security",
+   "agents",
+   "policy",
+   "open-weights"
+  ],
+  "featured": [
+   "OpenAI",
+   "recursive self-improvement",
+   "Anthropic",
+   "Gemini",
+   "Claude",
+   "ChatGPT"
+  ],
+  "mentioned": [
+   "Cursor",
+   "Vercel AI Gateway",
+   "GPT-6",
+   "Grok Build",
+   "distillation",
+   "Meta Muse",
+   "OpenRouter"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-03",
+  "path": "transcripts/ai-daily-brief/2026-12-03 - Why OpenAI and Anthropic Must Release Their Secret Models.md"
+ },
+ {
+  "podcast": "ai-daily-brief",
   "date": "2026-12-02",
   "title": "Bezos Is Back With America’s Best Open AI Model",
   "guests": null,
