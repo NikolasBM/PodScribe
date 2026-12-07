@@ -1,5 +1,29 @@
 [
  {
+  "podcast": "how-i-ai",
+  "date": "2026-12-07",
+  "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+  "guests": [
+   "Bill Dettering",
+   "Mike Murphy"
+  ],
+  "format": "interview",
+  "level": 1,
+  "length": "00:40:29",
+  "categories": [
+   "coding",
+   "work"
+  ],
+  "featured": [
+   "Claude"
+  ],
+  "mentioned": [
+   "OpenRouter"
+  ],
+  "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/How-two-basketball-coaches-built-an-AI-assistant-coach-with-Claude-Code--Bill-Dettering-and-Mike-Murphy-Hoopsalytics-e3tge7v",
+  "path": "transcripts/how-i-ai/2026-12-07 - How two basketball coaches built an AI assistant coach with Claude Code - Bill Dettering and Mike Murphy (Hoopsalytics).md"
+ },
+ {
   "podcast": "lennys-podcast",
   "date": "2026-12-06",
   "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
@@ -27,6 +51,62 @@
   ],
   "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
   "path": "transcripts/lennys-podcast/2026-12-06 - Inside tech’s fastest-growing role- Why everyone is hiring forward deployed engineers - Jack Gaul (Founding Deployed SWE @ Serval).md"
+ },
+ {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-06",
+  "title": "15 Ways to Do More With AI Right Now",
+  "guests": null,
+  "format": "commentary",
+  "level": 1,
+  "length": "00:25:00",
+  "categories": [
+   "agents",
+   "coding",
+   "work",
+   "marketing"
+  ],
+  "featured": [
+   "Claude",
+   "Claude Code",
+   "OpenAI Codex",
+   "Gemini",
+   "agent harness",
+   "Claude Cowork"
+  ],
+  "mentioned": [
+   "ChatGPT"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-06",
+  "path": "transcripts/ai-daily-brief/2026-12-06 - 15 Ways to Do More With AI Right Now.md"
+ },
+ {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-04",
+  "title": "What the NSA’s Warning About AI and Encryption Actually Means",
+  "guests": null,
+  "format": "news-analysis",
+  "level": 1,
+  "length": "00:32:00",
+  "categories": [
+   "policy",
+   "funding-markets",
+   "safety-security",
+   "open-weights"
+  ],
+  "featured": [
+   "Nvidia",
+   "DeepSeek",
+   "open-weight models",
+   "Meta Muse",
+   "Cognition Devin"
+  ],
+  "mentioned": [
+   "GPT-6",
+   "Project Glasswing"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-04",
+  "path": "transcripts/ai-daily-brief/2026-12-04 - What the NSA’s Warning About AI and Encryption Actually Means.md"
  },
  {
   "podcast": "practical-ai",
