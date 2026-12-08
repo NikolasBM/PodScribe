@@ -24,6 +24,33 @@
   "path": "transcripts/how-i-ai/2026-12-07 - How two basketball coaches built an AI assistant coach with Claude Code - Bill Dettering and Mike Murphy (Hoopsalytics).md"
  },
  {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-07",
+  "title": "AI Reignites the Fight Over Who Controls Encryption",
+  "guests": null,
+  "format": "news-analysis",
+  "level": 1,
+  "length": "00:28:00",
+  "categories": [
+   "policy",
+   "safety-security",
+   "models",
+   "funding-markets"
+  ],
+  "featured": [
+   "OpenAI",
+   "Nvidia",
+   "Gemini"
+  ],
+  "mentioned": [
+   "GPT-6",
+   "Replit",
+   "open-weight models"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-07",
+  "path": "transcripts/ai-daily-brief/2026-12-07 - AI Reignites the Fight Over Who Controls Encryption.md"
+ },
+ {
   "podcast": "lennys-podcast",
   "date": "2026-12-06",
   "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
