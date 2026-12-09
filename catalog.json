@@ -1,6 +1,63 @@
 [
  {
   "podcast": "how-i-ai",
+  "date": "2026-12-09",
+  "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+  "guests": [
+   "Nick Mayhew"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "00:38:15",
+  "categories": [
+   "coding",
+   "enterprise",
+   "agents",
+   "work"
+  ],
+  "featured": [
+   "Claude",
+   "Grok",
+   "Claude Code",
+   "Claude Opus",
+   "MCP"
+  ],
+  "mentioned": [
+   "Slack",
+   "Claude Cowork",
+   "ChatGPT",
+   "OpenClaw"
+  ],
+  "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/How-Metaview-hit-90-AI-adoption-company-wide--Nick-Mayhew-CTO--Metaview-e3tpc92",
+  "path": "transcripts/how-i-ai/2026-12-09 - How Metaview hit 90% AI adoption company-wide - Nick Mayhew (CTO, Metaview).md"
+ },
+ {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-08",
+  "title": "Apparently Anthropic Just Solved Math",
+  "guests": null,
+  "format": "news-analysis",
+  "level": 1,
+  "length": "00:23:00",
+  "categories": [
+   "funding-markets",
+   "policy",
+   "infrastructure",
+   "work"
+  ],
+  "featured": [
+   "Anthropic",
+   "Claude"
+  ],
+  "mentioned": [
+   "Claude Mythos",
+   "Meta Muse"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-08",
+  "path": "transcripts/ai-daily-brief/2026-12-08 - Apparently Anthropic Just Solved Math.md"
+ },
+ {
+  "podcast": "how-i-ai",
   "date": "2026-12-07",
   "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
   "guests": [
