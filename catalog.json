@@ -1,5 +1,29 @@
 [
  {
+  "podcast": "practical-ai",
+  "date": "2026-12-10",
+  "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+  "guests": [
+   "Brendon Ford"
+  ],
+  "format": "interview",
+  "level": 1,
+  "length": "00:45:43",
+  "categories": [
+   "agents",
+   "work",
+   "safety-security",
+   "enterprise"
+  ],
+  "featured": [],
+  "mentioned": [
+   "Claude",
+   "Microsoft Copilot"
+  ],
+  "url": "https://share.transistor.fm/s/0c5ed172",
+  "path": "transcripts/practical-ai/2026-12-10 - Building Safer AI Agents- Zero Trust & Risk Management.md"
+ },
+ {
   "podcast": "how-i-ai",
   "date": "2026-12-09",
   "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
