@@ -1,5 +1,36 @@
 [
  {
+  "podcast": "how-i-ai",
+  "date": "2026-12-11",
+  "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+  "guests": null,
+  "format": "review",
+  "level": 2,
+  "length": "00:33:19",
+  "categories": [
+   "coding",
+   "agents",
+   "design",
+   "models"
+  ],
+  "featured": [
+   "GPT-6",
+   "OpenAI Codex",
+   "OpenAI",
+   "ChatPRD",
+   "Blender",
+   "computer use"
+  ],
+  "mentioned": [
+   "Claude Code",
+   "Google Antigravity",
+   "vibe coding",
+   "multiplayer agents"
+  ],
+  "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/I-Hated-GPT-6-2--GPT-6-3-Astra-Changed-My-Mind-e3u20bk",
+  "path": "transcripts/how-i-ai/2026-12-11 - I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind..md"
+ },
+ {
   "podcast": "practical-ai",
   "date": "2026-12-10",
   "title": "Building Safer AI Agents: Zero Trust & Risk Management",
