@@ -1,5 +1,30 @@
 [
  {
+  "podcast": "lennys-podcast",
+  "date": "2026-12-13",
+  "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+  "guests": [
+   "Jeff Patton"
+  ],
+  "format": "interview",
+  "level": 1,
+  "length": "01:17:05",
+  "categories": [
+   "coding",
+   "work",
+   "agents"
+  ],
+  "featured": [
+   "Claude"
+  ],
+  "mentioned": [
+   "ChatGPT",
+   "vibe coding"
+  ],
+  "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+  "path": "transcripts/lennys-podcast/2026-12-13 - A grounding conversation on what AI is not changing - Jeff Patton.md"
+ },
+ {
   "podcast": "how-i-ai",
   "date": "2026-12-11",
   "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
@@ -31,6 +56,29 @@
   "path": "transcripts/how-i-ai/2026-12-11 - I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind..md"
  },
  {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-11",
+  "title": "An AI Pause Is Becoming a Real Possibility",
+  "guests": null,
+  "format": "news-analysis",
+  "level": 1,
+  "length": "00:22:00",
+  "categories": [
+   "safety-security",
+   "policy"
+  ],
+  "featured": [
+   "Anthropic",
+   "OpenAI",
+   "recursive self-improvement",
+   "Perplexity",
+   "Pacing the Frontier"
+  ],
+  "mentioned": [],
+  "url": "https://aidailybrief.ai/e/2026-12-11",
+  "path": "transcripts/ai-daily-brief/2026-12-11 - An AI Pause Is Becoming a Real Possibility.md"
+ },
+ {
   "podcast": "practical-ai",
   "date": "2026-12-10",
   "title": "Building Safer AI Agents: Zero Trust & Risk Management",
@@ -53,6 +101,40 @@
   ],
   "url": "https://share.transistor.fm/s/0c5ed172",
   "path": "transcripts/practical-ai/2026-12-10 - Building Safer AI Agents- Zero Trust & Risk Management.md"
+ },
+ {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-10",
+  "title": "I Made 47 Predictions About AI. Here’s How I Did",
+  "guests": null,
+  "format": "commentary",
+  "level": 1,
+  "length": "00:35:00",
+  "categories": [
+   "coding",
+   "agents",
+   "models",
+   "enterprise"
+  ],
+  "featured": [
+   "Gemini",
+   "Claude",
+   "vibe coding",
+   "Cursor",
+   "agent harness",
+   "Grok"
+  ],
+  "mentioned": [
+   "ChatGPT",
+   "NotebookLM",
+   "Manus",
+   "GPT-6",
+   "Claude Code",
+   "OpenAI Codex",
+   "open-weight models"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-10",
+  "path": "transcripts/ai-daily-brief/2026-12-10 - I Made 47 Predictions About AI. Here’s How I Did.md"
  },
  {
   "podcast": "how-i-ai",
@@ -85,6 +167,33 @@
   ],
   "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/How-Metaview-hit-90-AI-adoption-company-wide--Nick-Mayhew-CTO--Metaview-e3tpc92",
   "path": "transcripts/how-i-ai/2026-12-09 - How Metaview hit 90% AI adoption company-wide - Nick Mayhew (CTO, Metaview).md"
+ },
+ {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-09",
+  "title": "The Quiet Nationalization of AI",
+  "guests": null,
+  "format": "news-analysis",
+  "level": 1,
+  "length": "00:23:00",
+  "categories": [
+   "policy",
+   "models",
+   "safety-security",
+   "design"
+  ],
+  "featured": [
+   "Anthropic",
+   "OpenAI",
+   "Nano Banana",
+   "Meta Muse",
+   "Claude"
+  ],
+  "mentioned": [
+   "GPT-6"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-09",
+  "path": "transcripts/ai-daily-brief/2026-12-09 - The Quiet Nationalization of AI.md"
  },
  {
   "podcast": "ai-daily-brief",
