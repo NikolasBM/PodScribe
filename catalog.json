@@ -25,6 +25,29 @@
   "path": "transcripts/lennys-podcast/2026-12-13 - A grounding conversation on what AI is not changing - Jeff Patton.md"
  },
  {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-13",
+  "title": "The AI Gap Is Becoming a Chasm",
+  "guests": null,
+  "format": "commentary",
+  "level": 1,
+  "length": "00:26:00",
+  "categories": [
+   "agents",
+   "enterprise",
+   "model-strategy",
+   "work"
+  ],
+  "featured": [
+   "agent harness"
+  ],
+  "mentioned": [
+   "Claude"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-13",
+  "path": "transcripts/ai-daily-brief/2026-12-13 - The AI Gap Is Becoming a Chasm.md"
+ },
+ {
   "podcast": "how-i-ai",
   "date": "2026-12-11",
   "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
