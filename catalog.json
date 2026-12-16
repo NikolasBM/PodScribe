@@ -1,5 +1,35 @@
 [
  {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-14",
+  "title": "How GPT-6.3 Astra Changes What You Can Build With AI",
+  "guests": null,
+  "format": "review",
+  "level": 2,
+  "length": "00:28:00",
+  "categories": [
+   "models",
+   "design",
+   "model-strategy",
+   "coding"
+  ],
+  "featured": [
+   "GPT-6",
+   "OpenAI",
+   "Claude Fable",
+   "Terminal Bench"
+  ],
+  "mentioned": [
+   "Gemini",
+   "Blender",
+   "Claude Opus",
+   "OpenAI Codex",
+   "Claude"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-14",
+  "path": "transcripts/ai-daily-brief/2026-12-14 - How GPT-6.3 Astra Changes What You Can Build With AI.md"
+ },
+ {
   "podcast": "lennys-podcast",
   "date": "2026-12-13",
   "title": "A grounding conversation on what AI is not changing | Jeff Patton",
