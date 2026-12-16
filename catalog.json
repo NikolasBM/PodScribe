@@ -1,5 +1,35 @@
 [
  {
+  "podcast": "lennys-podcast",
+  "date": "2026-12-15",
+  "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+  "guests": [
+   "Melvin Johnson"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:15:32",
+  "categories": [
+   "models",
+   "agents",
+   "design",
+   "safety-security"
+  ],
+  "featured": [
+   "Google",
+   "Gemini"
+  ],
+  "mentioned": [
+   "recursive self-improvement",
+   "agent harness",
+   "Google Antigravity",
+   "open-weight models",
+   "Gemma"
+  ],
+  "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+  "path": "transcripts/lennys-podcast/2026-12-15 - Google is cooking- Inside DeepMind’s non-stop push to win the frontier.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-12-14",
   "title": "How GPT-6.3 Astra Changes What You Can Build With AI",
