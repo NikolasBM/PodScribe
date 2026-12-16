@@ -31,6 +31,36 @@
  },
  {
   "podcast": "ai-daily-brief",
+  "date": "2026-12-15",
+  "title": "The Next Big Shift in How We Use AI",
+  "guests": null,
+  "format": "news-analysis",
+  "level": 2,
+  "length": "00:27:00",
+  "categories": [
+   "agents",
+   "models",
+   "consumer",
+   "safety-security"
+  ],
+  "featured": [
+   "OpenAI",
+   "computer use",
+   "Gemini",
+   "Claude"
+  ],
+  "mentioned": [
+   "GPT-6",
+   "Instinct",
+   "ChatGPT",
+   "MCP",
+   "Claude Code"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-15",
+  "path": "transcripts/ai-daily-brief/2026-12-15 - The Next Big Shift in How We Use AI.md"
+ },
+ {
+  "podcast": "ai-daily-brief",
   "date": "2026-12-14",
   "title": "How GPT-6.3 Astra Changes What You Can Build With AI",
   "guests": null,
