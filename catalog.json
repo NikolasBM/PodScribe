@@ -1,5 +1,25 @@
 [
  {
+  "podcast": "practical-ai",
+  "date": "2026-12-17",
+  "title": "An AI Agent Walks Into a Bank…",
+  "guests": [
+   "Aser Blanco"
+  ],
+  "format": "interview",
+  "level": 1,
+  "length": "00:50:49",
+  "categories": [
+   "agents",
+   "safety-security",
+   "work"
+  ],
+  "featured": [],
+  "mentioned": [],
+  "url": "https://share.transistor.fm/s/687949d4",
+  "path": "transcripts/practical-ai/2026-12-17 - An AI Agent Walks Into a Bank….md"
+ },
+ {
   "podcast": "lennys-podcast",
   "date": "2026-12-15",
   "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
