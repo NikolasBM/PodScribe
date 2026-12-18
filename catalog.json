@@ -20,6 +20,28 @@
   "path": "transcripts/practical-ai/2026-12-17 - An AI Agent Walks Into a Bank….md"
  },
  {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-16",
+  "title": "The Two Great Fears Driving the AI Debate",
+  "guests": null,
+  "format": "news-analysis",
+  "level": 1,
+  "length": "00:29:00",
+  "categories": [
+   "safety-security",
+   "policy"
+  ],
+  "featured": [
+   "OpenAI",
+   "open-weight models"
+  ],
+  "mentioned": [
+   "recursive self-improvement"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-16",
+  "path": "transcripts/ai-daily-brief/2026-12-16 - The Two Great Fears Driving the AI Debate.md"
+ },
+ {
   "podcast": "lennys-podcast",
   "date": "2026-12-15",
   "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
