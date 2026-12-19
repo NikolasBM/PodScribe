@@ -21,6 +21,36 @@
  },
  {
   "podcast": "ai-daily-brief",
+  "date": "2026-12-17",
+  "title": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
+  "guests": null,
+  "format": "news-analysis",
+  "level": 1,
+  "length": "00:27:00",
+  "categories": [
+   "work",
+   "models",
+   "funding-markets",
+   "agents"
+  ],
+  "featured": [
+   "Meta Muse",
+   "OpenAI",
+   "Claude",
+   "Gemini"
+  ],
+  "mentioned": [
+   "GPT-6",
+   "ChatGPT",
+   "Claude Code",
+   "Claude Opus",
+   "Claude Mythos"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-17",
+  "path": "transcripts/ai-daily-brief/2026-12-17 - Why AI Job Anxiety Is So High When Unemployment Is So Low.md"
+ },
+ {
+  "podcast": "ai-daily-brief",
   "date": "2026-12-16",
   "title": "The Two Great Fears Driving the AI Debate",
   "guests": null,
