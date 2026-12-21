@@ -1,6 +1,31 @@
 [
  {
   "podcast": "ai-daily-brief",
+  "date": "2026-12-20",
+  "title": "12 Ways Real People Are Using AI",
+  "guests": null,
+  "format": "commentary",
+  "level": 1,
+  "length": "00:24:00",
+  "categories": [
+   "agents",
+   "coding",
+   "work"
+  ],
+  "featured": [
+   "Claude Code",
+   "Claude"
+  ],
+  "mentioned": [
+   "OpenAI Codex",
+   "Claude Opus",
+   "Claude Fable"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-20",
+  "path": "transcripts/ai-daily-brief/2026-12-20 - 12 Ways Real People Are Using AI.md"
+ },
+ {
+  "podcast": "ai-daily-brief",
   "date": "2026-12-18",
   "title": "AI Is Moving Faster Than Science Can Keep Up",
   "guests": null,
