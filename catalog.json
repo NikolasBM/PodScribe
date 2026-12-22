@@ -1,5 +1,35 @@
 [
  {
+  "podcast": "how-i-ai",
+  "date": "2026-12-21",
+  "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+  "guests": null,
+  "format": "review",
+  "level": 2,
+  "length": "00:41:21",
+  "categories": [
+   "coding",
+   "models",
+   "agents",
+   "design"
+  ],
+  "featured": [
+   "Claude Opus",
+   "Claude",
+   "Anthropic",
+   "Cognition Devin",
+   "Claude Sonnet",
+   "agent harness"
+  ],
+  "mentioned": [
+   "GPT-6",
+   "OpenAI Codex",
+   "ChatPRD"
+  ],
+  "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/My-honest-Opus-5-6-and-Sonnet-5-6-review-e3uoumc",
+  "path": "transcripts/how-i-ai/2026-12-21 - My honest Opus 5.6 and Sonnet 5.6 review.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-12-20",
   "title": "12 Ways Real People Are Using AI",
