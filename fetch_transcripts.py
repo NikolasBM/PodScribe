@@ -265,6 +265,44 @@ def feed_posts(podcast, since, until):
     return episodes
 
 
+def listed_posts(podcast, since, until):
+    """Podcast posts (guid, slug, title, date, url) from the site's own episode list, newest first. It goes further back
+    than the feed's latest 20. Entries that only link to YouTube have no page here and are left out."""
+    episodes, page = [], 1
+    while True:
+        doc = http_get(f"{podcast['episode_list']}?page={page}", timeout=30).decode("utf-8")
+        days = []
+        for card in re.findall(r'<article class="post-card.*?</article>', doc, flags=re.S):
+            link = re.search(r'<h3><a href="([^"]+)"[^>]*>(.*?)</a>', card, re.S)
+            when = re.search(r'<time datetime="(\d{4}-\d\d-\d\d)', card)
+            if not link or not when:
+                continue
+            day = date.fromisoformat(when[1])
+            days.append(day)
+            if link[1].startswith("/p/") and since <= day <= until:
+                url = podcast["site"] + link[1].rstrip("/")
+                title = " ".join(html.unescape(re.sub(r"<[^>]+>", "", link[2])).split())
+                episodes.append({"guid": url, "slug": post_slug(url), "url": url, "title": title, "date": day})
+        if not days and page == 1:
+            raise ValueError("no episodes found on the page; has its layout changed?")
+        if not days or min(days) < since or f'href="?page={page + 1}"' not in doc:
+            return episodes
+        page += 1
+        time.sleep(0.2)
+
+
+def page_transcript(url):
+    """The transcript of an episode page: in the article, or else the linked captions file. None if it has neither."""
+    doc = http_get(url + "/", timeout=30).decode("utf-8")
+    article = re.search(r'<article class="article-prose".*?</article>', doc, re.S)
+    if article and (body := substack_body(article[0])):
+        return body
+    captions = re.search(r'data-episode-transcript[^>]*?href="(https://[^"]+\.vtt)"', doc)
+    if not captions:
+        return None
+    return segments_to_body(parse_transcript_file(http_get(html.unescape(captions[1]), timeout=60).decode("utf-8"), "vtt")) or None
+
+
 def post_slug(url):
     """'https://www.latent.space/p/dyna' and 'https://latent.space/p/dyna/' are the same post: 'dyna'."""
     return url.rstrip("/").rsplit("/p/", 1)[-1]
@@ -277,7 +315,7 @@ def speaker_guests(body, podcast):
 
 def clean_title(title):
     """Leading emoji and symbols (the science podcast's microscope, say) are noise in a title."""
-    return re.sub(r"^[^\w]+", "", title).strip()
+    return re.sub(r"^[^\w\[(\"'“‘]+", "", title).strip()
 
 
 def stamp(text):
@@ -293,6 +331,8 @@ def substack_body(body_html):
     `Name: text` (for names already seen as labels), with inline [HH:MM:SS] or [MM:SS] markers. Headings (h2/h3) and
     `<strong>[MM:SS] Title</strong>` chapter lines are kept as `## Heading`; a `<br>` starts a new paragraph.
     """
+    body_html = re.sub(r"<(/?)b>", r"<\1strong>", body_html)  # Latent Space went from <strong> to <b> in November 2026
+    body_html = re.sub(r"<p>\s*<i>Automatically transcribed.*?</p>", "", body_html, flags=re.S)
     marker = re.search(r"<h[12][^>]*>(?:<[^>]+>)*\s*Transcript\s*(?:</[^>]+>)*</h[12]>", body_html)
     if not marker:
         return None
@@ -357,6 +397,12 @@ def fetch_substack(podcast, out_dir, since, until, limit, dry_run):
     except Exception as e:
         warn(f"{podcast['slug']}: {'feed' if podcast.get('feed') else 'archive'}: {type(e).__name__}: {e}")
         return 0
+    if podcast.get("episode_list"):
+        try:
+            in_feed = {e["slug"] for e in episodes}
+            episodes += [e for e in listed_posts(podcast, since, until) if e["slug"] not in in_feed]
+        except Exception as e:
+            warn(f"{podcast['slug']}: episode list: {type(e).__name__}: {e}; using only the feed")
     done = existing_guids(out_dir)
     done_slugs = {post_slug(read_doc(path)[0].get("url", "")) for path in out_dir.glob("*.md")}  # guids changed with the move
     todo = [e for e in episodes if e.get("guid", f"substack:{e.get('id')}") not in done and e["slug"] not in done_slugs]
@@ -364,18 +410,22 @@ def fetch_substack(podcast, out_dir, since, until, limit, dry_run):
         for episode in todo[:limit]:
             print(f"would fetch {episode['date']}: {episode['title']}")
         return 0
-    count = 0
+    count = missing = 0
     for episode in todo:
         if limit is not None and count >= limit:  # counts saved transcripts, not posts without one
             break
         date_str = episode["date"].isoformat()
         try:
-            post = episode if "body_html" in episode else http_json(f"{podcast['site']}/api/v1/posts/{episode['slug']}")
+            post = episode if "guid" in episode else http_json(f"{podcast['site']}/api/v1/posts/{episode['slug']}")
             body = substack_body(post.get("body_html") or "")
+            if body is None and podcast.get("episode_list"):
+                body = page_transcript(episode["url"])
         except Exception as e:
             warn(f"{date_str} {episode['title']}: {type(e).__name__}: {e}")
             continue
         if body is None:  # a podcast post without a transcript (show notes only)
+            print(f"no transcript yet: {date_str} {episode['title']}")
+            missing += (date.today() - episode["date"]).days <= LOOKBACK_DAYS
             continue
         title = clean_title(episode["title"])
         url = post.get("canonical_url") or post.get("url") or podcast["site"] + "/p/" + episode["slug"]
@@ -387,6 +437,8 @@ def fetch_substack(podcast, out_dir, since, until, limit, dry_run):
         print(f"saved {date_str}: {title}")
         count += 1
         time.sleep(0.2)
+    if missing:
+        warn(f"{podcast['slug']}: {missing} posts from the last {LOOKBACK_DAYS} days without a transcript; if this keeps growing, the site's format may have changed")
     return count
 
 

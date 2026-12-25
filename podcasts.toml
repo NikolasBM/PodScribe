@@ -49,8 +49,11 @@ source = "substack"
 site = "https://latent.space"
 # Left Substack in October 2026 (the archive API answers 404); the podcast feed carries the post bodies
 feed = "https://latent.space/feeds/podcasts.xml"
+# The feed holds only the latest 20 posts, and since November 2026 most have the transcript only as a captions file (VTT)
+# linked on the episode page. This list names all episodes.
+episode_list = "https://latent.space/podcasts/"
 # Since the move the transcripts have no speaker labels: "Topic — Jane Doe, Company" names the guest(s)
-guest_title_pattern = '— (?:with )?(?P<guest>[A-Z][^,—]*?)(?:,| of |\s*$)'
+guest_title_pattern = '(?:— (?:with )?(?:\w+ CEO )?|\s- )(?P<guest>(?!A Latent)[A-Z][^,—|()]*?)(?:,| of |\s*\||\s+& Team|\s+\(CEO|\s*$)'
 since = 2026-06-01
 host = "Swyx"
 hosts = ["Swyx", "Alessio", "Vibhu", "Voiceover", "Sarah Guo", "Elad Gil"]
