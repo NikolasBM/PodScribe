@@ -1,5 +1,34 @@
 [
  {
+  "podcast": "latent-space",
+  "date": "2026-12-24",
+  "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+  "guests": [
+   "Daksh Gupta"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:23:51",
+  "categories": [
+   "coding",
+   "agents",
+   "funding-markets",
+   "model-strategy"
+  ],
+  "featured": [
+   "agent harness"
+  ],
+  "mentioned": [
+   "Cursor",
+   "Cognition Devin",
+   "Claude",
+   "ChatGPT",
+   "OpenAI Codex"
+  ],
+  "url": "https://latent.space/p/greptile",
+  "path": "transcripts/latent-space/2026-12-24 - The Death of Human Code Review- — Greptile CEO Daksh Gupta.md"
+ },
+ {
   "podcast": "how-i-ai",
   "date": "2026-12-23",
   "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
@@ -82,6 +111,38 @@
   "path": "transcripts/ai-daily-brief/2026-12-22 - Claude Opus 5.6- Everything You Need to Know.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-12-21",
+  "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+  "guests": [
+   "Jared Friedman"
+  ],
+  "format": "interview",
+  "level": 1,
+  "length": "01:08:30",
+  "categories": [
+   "coding",
+   "agents",
+   "infrastructure",
+   "work"
+  ],
+  "featured": [
+   "Claude Code",
+   "Claude"
+  ],
+  "mentioned": [
+   "Instinct",
+   "agent harness",
+   "recursive self-improvement",
+   "OpenAI Codex",
+   "ChatGPT",
+   "Meta Muse",
+   "OpenClaw"
+  ],
+  "url": "https://latent.space/p/yc-ai",
+  "path": "transcripts/latent-space/2026-12-21 - How Y Combinator Reinvented Itself for AI — Jared Friedman - Forward Deployed.md"
+ },
+ {
   "podcast": "how-i-ai",
   "date": "2026-12-21",
   "title": "My honest Opus 5.6 and Sonnet 5.6 review",
@@ -162,6 +223,33 @@
   "path": "transcripts/ai-daily-brief/2026-12-20 - 12 Ways Real People Are Using AI.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-12-18",
+  "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+  "guests": [
+   "Mike Cannon-Brookes"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "00:55:16",
+  "categories": [
+   "agents",
+   "coding",
+   "work",
+   "enterprise"
+  ],
+  "featured": [
+   "agent harness",
+   "multiplayer agents"
+  ],
+  "mentioned": [
+   "MCP",
+   "Claude"
+  ],
+  "url": "https://latent.space/p/atlassian",
+  "path": "transcripts/latent-space/2026-12-18 - Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-12-18",
   "title": "AI Is Moving Faster Than Science Can Keep Up",
@@ -209,6 +297,62 @@
   "mentioned": [],
   "url": "https://share.transistor.fm/s/687949d4",
   "path": "transcripts/practical-ai/2026-12-17 - An AI Agent Walks Into a Bank….md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-12-17",
+  "title": "A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+  "guests": [
+   "Adrian Veres",
+   "Sam Sinai"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:54:39",
+  "categories": [
+   "models"
+  ],
+  "featured": [],
+  "mentioned": [],
+  "url": "https://latent.space/p/dyno",
+  "path": "transcripts/latent-space/2026-12-17 - A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-12-17",
+  "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+  "guests": [
+   "Harrison Chase",
+   "Julia Schottenstein"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:19:19",
+  "categories": [
+   "agents",
+   "enterprise",
+   "marketing",
+   "consumer"
+  ],
+  "featured": [
+   "agent harness",
+   "multiplayer agents"
+  ],
+  "mentioned": [
+   "Instinct",
+   "Slack",
+   "Meta Muse",
+   "ChatGPT",
+   "MCP",
+   "Jev",
+   "OpenAI Codex",
+   "Claude",
+   "computer use",
+   "Granola",
+   "Manus"
+  ],
+  "url": "https://latent.space/p/langchain-agents",
+  "path": "transcripts/latent-space/2026-12-17 - The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain.md"
  },
  {
   "podcast": "ai-daily-brief",
@@ -291,6 +435,34 @@
   ],
   "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
   "path": "transcripts/lennys-podcast/2026-12-15 - Google is cooking- Inside DeepMind’s non-stop push to win the frontier.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-12-15",
+  "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+  "guests": [
+   "Alex Shaw"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "00:56:23",
+  "categories": [
+   "coding",
+   "agents",
+   "models",
+   "work"
+  ],
+  "featured": [
+   "Terminal Bench",
+   "agent harness"
+  ],
+  "mentioned": [
+   "Perplexity",
+   "OpenAI Codex",
+   "OpenRouter"
+  ],
+  "url": "https://latent.space/p/harbor",
+  "path": "transcripts/latent-space/2026-12-15 - How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest.md"
  },
  {
   "podcast": "ai-daily-brief",
@@ -479,6 +651,29 @@
   "path": "transcripts/practical-ai/2026-12-10 - Building Safer AI Agents- Zero Trust & Risk Management.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-12-10",
+  "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+  "guests": null,
+  "format": "interview",
+  "level": 2,
+  "length": "00:35:32",
+  "categories": [
+   "coding",
+   "agents",
+   "model-strategy"
+  ],
+  "featured": [
+   "Lovable",
+   "agent harness"
+  ],
+  "mentioned": [
+   "ChatGPT"
+  ],
+  "url": "https://latent.space/p/lovable",
+  "path": "transcripts/latent-space/2026-12-10 - Inside Lovable- Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-12-10",
   "title": "I Made 47 Predictions About AI. Here’s How I Did",
@@ -572,6 +767,30 @@
   "path": "transcripts/ai-daily-brief/2026-12-09 - The Quiet Nationalization of AI.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-12-08",
+  "title": "The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+  "guests": [
+   "Jan Čurn"
+  ],
+  "format": "interview",
+  "level": 1,
+  "length": "00:23:47",
+  "categories": [
+   "agents"
+  ],
+  "featured": [
+   "MCP"
+  ],
+  "mentioned": [
+   "OpenRouter",
+   "ChatGPT",
+   "Claude"
+  ],
+  "url": "https://latent.space/p/apify",
+  "path": "transcripts/latent-space/2026-12-08 - The State of Agentic Commerce — Jan Čurn, CEO of Apify.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-12-08",
   "title": "Apparently Anthropic Just Solved Math",
@@ -595,6 +814,26 @@
   ],
   "url": "https://aidailybrief.ai/e/2026-12-08",
   "path": "transcripts/ai-daily-brief/2026-12-08 - Apparently Anthropic Just Solved Math.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-12-07",
+  "title": "Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+  "guests": [
+   "Fred Parietti"
+  ],
+  "format": "interview",
+  "level": 1,
+  "length": "01:29:49",
+  "categories": [
+   "work"
+  ],
+  "featured": [],
+  "mentioned": [
+   "ChatGPT"
+  ],
+  "url": "https://latent.space/p/multiply",
+  "path": "transcripts/latent-space/2026-12-07 - Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs.md"
  },
  {
   "podcast": "how-i-ai",
@@ -677,6 +916,36 @@
   "path": "transcripts/lennys-podcast/2026-12-06 - Inside tech’s fastest-growing role- Why everyone is hiring forward deployed engineers - Jack Gaul (Founding Deployed SWE @ Serval).md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-12-06",
+  "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+  "guests": null,
+  "format": "interview",
+  "level": 2,
+  "length": "01:29:00",
+  "categories": [
+   "agents",
+   "models",
+   "open-weights"
+  ],
+  "featured": [
+   "agent harness",
+   "distillation"
+  ],
+  "mentioned": [
+   "Kimi",
+   "Cursor",
+   "Perplexity",
+   "DeepSeek",
+   "Claude",
+   "GPT-6",
+   "Hugging Face incident",
+   "Grok Bot"
+  ],
+  "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
+  "path": "transcripts/latent-space/2026-12-06 - NeurIPS 2026 Preview- alphaXiv’s Top 100 Papers of 2026.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-12-06",
   "title": "15 Ways to Do More With AI Right Now",
@@ -703,6 +972,99 @@
   ],
   "url": "https://aidailybrief.ai/e/2026-12-06",
   "path": "transcripts/ai-daily-brief/2026-12-06 - 15 Ways to Do More With AI Right Now.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-12-04",
+  "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+  "guests": [
+   "Lauren Tan",
+   "Matt Palmer"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:02:24",
+  "categories": [
+   "agents",
+   "coding",
+   "consumer",
+   "work"
+  ],
+  "featured": [
+   "Grok Bot",
+   "Slack",
+   "Cursor",
+   "agent harness",
+   "computer use"
+  ],
+  "mentioned": [
+   "Meta Muse",
+   "Instinct",
+   "distillation"
+  ],
+  "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
+  "path": "transcripts/latent-space/2026-12-04 - Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-12-04",
+  "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+  "guests": null,
+  "format": "interview",
+  "level": 2,
+  "length": "02:02:35",
+  "categories": [
+   "models",
+   "agents",
+   "model-strategy",
+   "coding"
+  ],
+  "featured": [
+   "Artificial Analysis",
+   "Jev",
+   "open-weight models",
+   "Claude Opus",
+   "agent harness"
+  ],
+  "mentioned": [
+   "GPT-6",
+   "Meta Muse",
+   "SWE-bench",
+   "Instinct",
+   "distillation",
+   "DeepSeek",
+   "Gemma"
+  ],
+  "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+  "path": "transcripts/latent-space/2026-12-04 - Inside Artificial Analysis v5- How the AI Leaderboard Got Rebuilt.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-12-04",
+  "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+  "guests": null,
+  "format": "interview",
+  "level": 1,
+  "length": "01:13:30",
+  "categories": [
+   "work",
+   "coding",
+   "enterprise",
+   "agents"
+  ],
+  "featured": [
+   "Anthropic",
+   "Claude Code",
+   "Claude"
+  ],
+  "mentioned": [
+   "Cognition Devin",
+   "MCP",
+   "Microsoft Copilot",
+   "Claude Cowork"
+  ],
+  "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
+  "path": "transcripts/latent-space/2026-12-04 - Inside Ode with Anthropic's $1.5B AI Services Bet - Eddie Siegel & Hugh Wimberly.md"
  },
  {
   "podcast": "ai-daily-brief",
@@ -747,6 +1109,28 @@
   "mentioned": [],
   "url": "https://share.transistor.fm/s/1d32ae52",
   "path": "transcripts/practical-ai/2026-12-03 - AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-12-03",
+  "title": "Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+  "guests": [
+   "Sri Kosuri"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:27:50",
+  "categories": [
+   "agents",
+   "work"
+  ],
+  "featured": [],
+  "mentioned": [
+   "Cursor",
+   "Claude"
+  ],
+  "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
+  "path": "transcripts/latent-space/2026-12-03 - Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant.md"
  },
  {
   "podcast": "ai-daily-brief",
@@ -814,6 +1198,35 @@
   "path": "transcripts/ai-daily-brief/2026-12-02 - Bezos Is Back With America’s Best Open AI Model.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-12-01",
+  "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+  "guests": [
+   "Melvin Johnson",
+   "Omar Sanseviero"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "00:28:00",
+  "categories": [
+   "models",
+   "coding",
+   "agents"
+  ],
+  "featured": [
+   "Google Antigravity",
+   "Gemini",
+   "agent harness",
+   "Google DeepMind"
+  ],
+  "mentioned": [
+   "Gemma",
+   "OpenAI Decisions API"
+  ],
+  "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
+  "path": "transcripts/latent-space/2026-12-01 - How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-12-01",
   "title": "OpenAI Says the Future Must Stay in Human Hands",
@@ -844,6 +1257,22 @@
   ],
   "url": "https://aidailybrief.ai/e/2026-12-01",
   "path": "transcripts/ai-daily-brief/2026-12-01 - OpenAI Says the Future Must Stay in Human Hands.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-11-30",
+  "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+  "guests": [
+   "Viren Jain"
+  ],
+  "format": "interview",
+  "level": 1,
+  "length": "01:20:06",
+  "categories": [],
+  "featured": [],
+  "mentioned": [],
+  "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+  "path": "transcripts/latent-space/2026-11-30 - Your Brain Is Not RAM- Your Personality Is In the Wetware — Viren Jain, Google Research.md"
  },
  {
   "podcast": "how-i-ai",
@@ -967,6 +1396,32 @@
   "path": "transcripts/ai-daily-brief/2026-11-29 - The Personal Software People Are Actually Building With AI.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-11-27",
+  "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+  "guests": [
+   "Gabe Greenberg"
+  ],
+  "format": "interview",
+  "level": 1,
+  "length": "00:31:52",
+  "categories": [
+   "work",
+   "coding",
+   "agents",
+   "enterprise"
+  ],
+  "featured": [
+   "computer use"
+  ],
+  "mentioned": [
+   "SWE-bench",
+   "Slack"
+  ],
+  "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i",
+  "path": "transcripts/latent-space/2026-11-27 - Inside the AI Training Data Market — Gabe Greenberg, G2i.md"
+ },
+ {
   "podcast": "practical-ai",
   "date": "2026-11-26",
   "title": "Humans in a Post-Human World",
@@ -982,6 +1437,70 @@
   "mentioned": [],
   "url": "https://share.transistor.fm/s/45701c1a",
   "path": "transcripts/practical-ai/2026-11-26 - Humans in a Post-Human World.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-11-26",
+  "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+  "guests": [
+   "Jeff Barg"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:12:00",
+  "categories": [
+   "agents",
+   "coding",
+   "marketing",
+   "model-strategy"
+  ],
+  "featured": [
+   "Claude Code",
+   "agent harness",
+   "model routing",
+   "open-weight models"
+  ],
+  "mentioned": [
+   "ChatGPT",
+   "Jev",
+   "MCP",
+   "Cursor",
+   "GLM",
+   "OpenAI Codex"
+  ],
+  "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
+  "path": "transcripts/latent-space/2026-11-26 - How Clay Builds GTM Agents — Jeff Barg, Head of AI.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-11-25",
+  "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+  "guests": [
+   "Thariq Shihipar"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "00:53:46",
+  "categories": [
+   "coding",
+   "work",
+   "agents",
+   "models"
+  ],
+  "featured": [
+   "Jev",
+   "recursive self-improvement",
+   "Claude",
+   "agent harness"
+  ],
+  "mentioned": [
+   "Claude Opus",
+   "computer use",
+   "Figma",
+   "GPT-6"
+  ],
+  "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai",
+  "path": "transcripts/latent-space/2026-11-25 - The Revolution vs The Renaissance — Thariq Shihipar, OpenAI.md"
  },
  {
   "podcast": "how-i-ai",
@@ -1212,6 +1731,29 @@
   "path": "transcripts/practical-ai/2026-11-19 - Building Human-Centered AI.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-11-19",
+  "title": "Why Linear says Issue Tracking is Dead — Cristina Cordova, COO",
+  "guests": [
+   "Cristina Cordova"
+  ],
+  "format": "interview",
+  "level": 1,
+  "length": "01:22:28",
+  "categories": [
+   "agents",
+   "work",
+   "coding",
+   "model-strategy"
+  ],
+  "featured": [
+   "MCP"
+  ],
+  "mentioned": [],
+  "url": "https://latent.space/p/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo",
+  "path": "transcripts/latent-space/2026-11-19 - Why Linear says Issue Tracking is Dead — Cristina Cordova, COO.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-11-19",
   "title": "The 10 Biggest Days in AI History",
@@ -1290,6 +1832,35 @@
   ],
   "url": "https://aidailybrief.ai/e/2026-11-17",
   "path": "transcripts/ai-daily-brief/2026-11-17 - How Business AI Use is Changing.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-11-16",
+  "title": "Building Visual Intelligence — Andreas Blattmann & Dustin Podell, Black Forest Labs",
+  "guests": [
+   "Andreas Blattmann",
+   "Dustin Podell"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:37:37",
+  "categories": [
+   "design",
+   "models",
+   "work"
+  ],
+  "featured": [],
+  "mentioned": [
+   "Nano Banana",
+   "distillation",
+   "ChatGPT",
+   "Gemma",
+   "Qwen",
+   "Gemini",
+   "Whisperflow"
+  ],
+  "url": "https://latent.space/p/bfl",
+  "path": "transcripts/latent-space/2026-11-16 - Building Visual Intelligence — Andreas Blattmann & Dustin Podell, Black Forest Labs.md"
  },
  {
   "podcast": "how-i-ai",
@@ -1518,6 +2089,32 @@
   "path": "transcripts/ai-daily-brief/2026-11-11 - Wall Street Has No Idea What Anthropic Is Worth.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-11-10",
+  "title": "Designing for Agents — Zeno Rocha, Resend",
+  "guests": [
+   "Zeno Rocha"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:25:24",
+  "categories": [
+   "agents",
+   "coding"
+  ],
+  "featured": [
+   "MCP"
+  ],
+  "mentioned": [
+   "Slack",
+   "computer use",
+   "OpenAI Codex",
+   "GPT-6"
+  ],
+  "url": "https://latent.space/p/resend",
+  "path": "transcripts/latent-space/2026-11-10 - Designing for Agents — Zeno Rocha, Resend.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-11-10",
   "title": "Fable 5.2 Is the Best AI Ever. So Why Am I Not Switching Yet?",
@@ -1546,6 +2143,31 @@
   ],
   "url": "https://aidailybrief.ai/e/2026-11-10",
   "path": "transcripts/ai-daily-brief/2026-11-10 - Fable 5.2 Is the Best AI Ever. So Why Am I Not Switching Yet-.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-11-09",
+  "title": "What Frontier Labs Buy: A Data Deep Dive with Handshake AI — Garrett Lord & Team",
+  "guests": [
+   "Garrett Lord"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "02:43:36",
+  "categories": [
+   "safety-security",
+   "agents",
+   "models",
+   "enterprise"
+  ],
+  "featured": [
+   "recursive self-improvement"
+  ],
+  "mentioned": [
+   "Claude"
+  ],
+  "url": "https://latent.space/p/handshake",
+  "path": "transcripts/latent-space/2026-11-09 - What Frontier Labs Buy- A Data Deep Dive with Handshake AI — Garrett Lord & Team.md"
  },
  {
   "podcast": "how-i-ai",
@@ -1656,6 +2278,41 @@
   "path": "transcripts/lennys-podcast/2026-11-08 - Why PMs are suddenly valuable again - Tulsee Doshi (Head of Product, Gemini).md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-11-08",
+  "title": "[One Million AI Engineer Special] How Stanford Teaches AI-Native Engineering — Mihail Eric, Monaco",
+  "guests": [
+   "Mihail Eric"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:59:56",
+  "categories": [
+   "agents",
+   "coding",
+   "work"
+  ],
+  "featured": [
+   "agent harness",
+   "MCP",
+   "Claude Code",
+   "Claude"
+  ],
+  "mentioned": [
+   "Cursor",
+   "Warp",
+   "Grok Bot",
+   "OpenRouter",
+   "OpenAI Codex",
+   "Cognition Devin",
+   "ChatGPT",
+   "Meta Muse",
+   "Grok"
+  ],
+  "url": "https://latent.space/p/one_million_ai_engineer_special_how_stanford_teaches_ai-native_engineering_mihail_eric_monaco",
+  "path": "transcripts/latent-space/2026-11-08 - [One Million AI Engineer Special] How Stanford Teaches AI-Native Engineering — Mihail Eric, Monaco.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-11-08",
   "title": "Agentic Video Is Real and Here’s What You Should Try",
@@ -1682,6 +2339,26 @@
   ],
   "url": "https://aidailybrief.ai/e/2026-11-08",
   "path": "transcripts/ai-daily-brief/2026-11-08 - Agentic Video Is Real and Here’s What You Should Try.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-11-06",
+  "title": "Controlling Biology - Fabian Theis, Helmholtz Munich",
+  "guests": [
+   "Fabian Theis"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "00:50:02",
+  "categories": [
+   "models",
+   "agents",
+   "work"
+  ],
+  "featured": [],
+  "mentioned": [],
+  "url": "https://latent.space/p/controlling-biology-fabian-theis-helmholtz-munich",
+  "path": "transcripts/latent-space/2026-11-06 - Controlling Biology - Fabian Theis, Helmholtz Munich.md"
  },
  {
   "podcast": "ai-daily-brief",
@@ -1815,6 +2492,37 @@
   "path": "transcripts/ai-daily-brief/2026-11-03 - AI Lurches Toward Recursive Self-Improvement.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-11-02",
+  "title": "Building Legal Agents When You Can't See the Data - Jacob Lauritzen, CTO of Legora",
+  "guests": [
+   "Jacob Lauritzen"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:07:02",
+  "categories": [
+   "work",
+   "agents",
+   "model-strategy",
+   "models"
+  ],
+  "featured": [
+   "agent harness",
+   "ChatGPT"
+  ],
+  "mentioned": [
+   "Slack",
+   "Claude",
+   "GPT-6",
+   "Gemini",
+   "Claude Mythos",
+   "open-weight models"
+  ],
+  "url": "https://latent.space/p/building_legal_agents_when_you_can_t_see_the_data_-_jacob_lauritzen_cto_of_legora",
+  "path": "transcripts/latent-space/2026-11-02 - Building Legal Agents When You Can't See the Data - Jacob Lauritzen, CTO of Legora.md"
+ },
+ {
   "podcast": "how-i-ai",
   "date": "2026-11-02",
   "title": "How Figma’s PMs actually use AI every day | Ezra Mechaber (PM, Figma)",
@@ -1907,6 +2615,29 @@
   "path": "transcripts/ai-daily-brief/2026-11-01 - AI Won’t Make Our Minds Useless According to 400 Years of History.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-10-31",
+  "title": "Agents Prompt People: Using Agents for Long-Horizon Financial Work",
+  "guests": null,
+  "format": "interview",
+  "level": 2,
+  "length": "00:25:20",
+  "categories": [
+   "agents",
+   "safety-security",
+   "work",
+   "model-strategy"
+  ],
+  "featured": [
+   "agent harness"
+  ],
+  "mentioned": [
+   "Jev"
+  ],
+  "url": "https://latent.space/p/arca",
+  "path": "transcripts/latent-space/2026-10-31 - Agents Prompt People- Using Agents for Long-Horizon Financial Work.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-10-30",
   "title": "How the Most AI-Pilled Company in the World Works",
@@ -1989,6 +2720,32 @@
   "path": "transcripts/ai-daily-brief/2026-10-29 - The AI Rankings Just Got Reshuffled.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-10-28",
+  "title": "Why Agents Love Supabase",
+  "guests": null,
+  "format": "interview",
+  "level": 2,
+  "length": "01:15:33",
+  "categories": [
+   "coding",
+   "agents",
+   "funding-markets",
+   "work"
+  ],
+  "featured": [
+   "vibe coding"
+  ],
+  "mentioned": [
+   "Lovable",
+   "agent harness",
+   "Slack",
+   "ChatGPT"
+  ],
+  "url": "https://latent.space/p/supabase",
+  "path": "transcripts/latent-space/2026-10-28 - Why Agents Love Supabase.md"
+ },
+ {
   "podcast": "how-i-ai",
   "date": "2026-10-28",
   "title": "Grok vs. Dot vs. Muse vs. Claude Duet: which one crushes the competition?",
@@ -2047,6 +2804,39 @@
   ],
   "url": "https://aidailybrief.ai/e/2026-10-28",
   "path": "transcripts/ai-daily-brief/2026-10-28 - AI Can Now Create Worlds You Can Change in Real Time.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-10-27",
+  "title": "How Anthropic ships the #1 LLM in the World safely: Separating the Brain from the Hands",
+  "guests": null,
+  "format": "interview",
+  "level": 2,
+  "length": "01:46:06",
+  "categories": [
+   "agents",
+   "safety-security",
+   "coding",
+   "models"
+  ],
+  "featured": [
+   "Claude",
+   "Anthropic",
+   "Claude Opus",
+   "Slack",
+   "agent harness",
+   "distillation",
+   "Claude Code",
+   "Claude Fable",
+   "model routing"
+  ],
+  "mentioned": [
+   "Claude Cowork",
+   "computer use",
+   "Claude Mythos"
+  ],
+  "url": "https://latent.space/p/how_anthropic_ships_the_1_llm_in_the_world_safely_separating_the_brain_from_the_hands",
+  "path": "transcripts/latent-space/2026-10-27 - How Anthropic ships the #1 LLM in the World safely- Separating the Brain from the Hands.md"
  },
  {
   "podcast": "ai-daily-brief",
@@ -2601,6 +3391,29 @@
   ],
   "url": "https://aidailybrief.ai/e/2026-10-15",
   "path": "transcripts/ai-daily-brief/2026-10-15 - How the Latest AI Leap Is Disrupting Business Models.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-10-14",
+  "title": "Lab-in-the-Loop at Compute Speed — Ian Quigley, Leash Bio",
+  "guests": [
+   "Ian Quigley"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:48:49",
+  "categories": [
+   "agents",
+   "models"
+  ],
+  "featured": [
+   "Hermes Agent"
+  ],
+  "mentioned": [
+   "Claude"
+  ],
+  "url": "https://latent.space/p/lab-in-the-loop-at-compute-speed",
+  "path": "transcripts/latent-space/2026-10-14 - Lab-in-the-Loop at Compute Speed — Ian Quigley, Leash Bio.md"
  },
  {
   "podcast": "how-i-ai",
@@ -3617,6 +4430,25 @@
   "path": "transcripts/ai-daily-brief/2026-09-24 - AI Agents Are Moving Into the Real World.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-09-23",
+  "title": "Bio-security is an AI Arms Race - Eric Nguyen (CEO, Radical Numerics)",
+  "guests": [
+   "Eric Nguyen"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:31:19",
+  "categories": [
+   "models",
+   "safety-security"
+  ],
+  "featured": [],
+  "mentioned": [],
+  "url": "https://latent.space/p/bio-security-is-an-ai-arms-race-eric",
+  "path": "transcripts/latent-space/2026-09-23 - Bio-security is an AI Arms Race - Eric Nguyen (CEO, Radical Numerics).md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-09-23",
   "title": "Opus 5.5 vs GPT-6 Sol and Luna",
@@ -3649,6 +4481,30 @@
   ],
   "url": "https://aidailybrief.ai/e/2026-09-23",
   "path": "transcripts/ai-daily-brief/2026-09-23 - Opus 5.5 vs GPT-6 Sol and Luna.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-09-22",
+  "title": "An Oscar, Two Asteroids, and the Algorithm in Your sklearn: John Platt on AI for Science",
+  "guests": null,
+  "format": "interview",
+  "level": 2,
+  "length": "02:01:05",
+  "categories": [
+   "agents",
+   "coding",
+   "work",
+   "models"
+  ],
+  "featured": [
+   "Gemini",
+   "agent harness"
+  ],
+  "mentioned": [
+   "Google Antigravity"
+  ],
+  "url": "https://latent.space/p/john-platt",
+  "path": "transcripts/latent-space/2026-09-22 - An Oscar, Two Asteroids, and the Algorithm in Your sklearn- John Platt on AI for Science.md"
  },
  {
   "podcast": "how-i-ai",
@@ -4908,6 +5764,24 @@
   "path": "transcripts/ai-daily-brief/2026-08-27 - How We Deal With Rogue AI.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-08-26",
+  "title": "“We have foundation models for language, not for physics” — Anima Anandkumar, Bren Professor of Computing",
+  "guests": [
+   "Anima Anandkumar"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:23:09",
+  "categories": [
+   "models"
+  ],
+  "featured": [],
+  "mentioned": [],
+  "url": "https://latent.space/p/anima",
+  "path": "transcripts/latent-space/2026-08-26 - “We have foundation models for language, not for physics” — Anima Anandkumar, Bren Professor of Computing.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-08-26",
   "title": "5 Rules for Better AI Writing",
@@ -5452,6 +6326,29 @@
   ],
   "url": "https://aidailybrief.ai/e/2026-08-12",
   "path": "transcripts/ai-daily-brief/2026-08-12 - Grok Bot Finally Makes AI Agents Easy.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-08-11",
+  "title": "The BioAI Phase Shift - Matthew McPartlon & Neil Patil, Chai Discovery",
+  "guests": [
+   "Matthew McPartlon",
+   "Neil Patil"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:34:44",
+  "categories": [
+   "models",
+   "infrastructure",
+   "work"
+  ],
+  "featured": [],
+  "mentioned": [
+   "Claude"
+  ],
+  "url": "https://latent.space/p/chai-discovery",
+  "path": "transcripts/latent-space/2026-08-11 - The BioAI Phase Shift - Matthew McPartlon & Neil Patil, Chai Discovery.md"
  },
  {
   "podcast": "ai-daily-brief",
@@ -6247,6 +7144,25 @@
   "path": "transcripts/ai-daily-brief/2026-07-22 - Wait... Just How Good IS GPT-6-.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-07-21",
+  "title": "Causal Models Need Causal Data - Xaira’s X-Cell model for Drug Discovery (Bo Wang & Ci Chu, Chief Discovery Officer & Chief AI Scientist)",
+  "guests": null,
+  "format": "interview",
+  "level": 2,
+  "length": "01:28:53",
+  "categories": [
+   "models",
+   "work"
+  ],
+  "featured": [],
+  "mentioned": [
+   "ChatGPT"
+  ],
+  "url": "https://latent.space/p/xaira",
+  "path": "transcripts/latent-space/2026-07-21 - Causal Models Need Causal Data - Xaira’s X-Cell model for Drug Discovery (Bo Wang & Ci Chu, Chief Discovery Officer & Chief AI Scientist).md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-07-21",
   "title": "The Fight Over Which AI Models You Can Use",
@@ -6376,6 +7292,28 @@
   ],
   "url": "https://aidailybrief.ai/e/2026-07-17",
   "path": "transcripts/ai-daily-brief/2026-07-17 - Is Kimi K3 Really Fable Class-.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-07-16",
+  "title": "The Lab of the Future Should Feel Like a Data Center — Andy Beam & Rafa Gómez-Bombarelli, Lila Sciences",
+  "guests": [
+   "Andy Beam",
+   "Rafa Gómez-Bombarelli"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:40:45",
+  "categories": [
+   "agents",
+   "infrastructure"
+  ],
+  "featured": [],
+  "mentioned": [
+   "open-weight models"
+  ],
+  "url": "https://latent.space/p/the-lab-of-the-future-should-feel",
+  "path": "transcripts/latent-space/2026-07-16 - The Lab of the Future Should Feel Like a Data Center — Andy Beam & Rafa Gómez-Bombarelli, Lila Sciences.md"
  },
  {
   "podcast": "ai-daily-brief",
@@ -6819,6 +7757,31 @@
   ],
   "url": "https://aidailybrief.ai/e/2026-07-02",
   "path": "transcripts/ai-daily-brief/2026-07-02 - AI Companies Are Hiring More.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-07-01",
+  "title": "The Coolest Diffusion Research Isn't in LLMs — Evan Feinberg & Sergey Edunov, Genesis Molecular AI",
+  "guests": [
+   "Evan Feinberg",
+   "Sergey Edunov"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:48:10",
+  "categories": [
+   "agents",
+   "models",
+   "work"
+  ],
+  "featured": [],
+  "mentioned": [
+   "ChatGPT",
+   "Claude",
+   "Cursor"
+  ],
+  "url": "https://latent.space/p/the-coolest-diffusion-research-isnt",
+  "path": "transcripts/latent-space/2026-07-01 - The Coolest Diffusion Research Isn't in LLMs — Evan Feinberg & Sergey Edunov, Genesis Molecular AI.md"
  },
  {
   "podcast": "ai-daily-brief",
@@ -7296,6 +8259,29 @@
   "path": "transcripts/ai-daily-brief/2026-06-18 - The Models Trying to Fill the Fable Gap.md"
  },
  {
+  "podcast": "latent-space",
+  "date": "2026-06-17",
+  "title": "The Self-Driving Lab — Joseph Krause, Radical AI",
+  "guests": [
+   "Joseph Krause"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:15:43",
+  "categories": [
+   "agents",
+   "work",
+   "models"
+  ],
+  "featured": [],
+  "mentioned": [
+   "Claude",
+   "ChatGPT"
+  ],
+  "url": "https://latent.space/p/radical-ai",
+  "path": "transcripts/latent-space/2026-06-17 - The Self-Driving Lab — Joseph Krause, Radical AI.md"
+ },
+ {
   "podcast": "ai-daily-brief",
   "date": "2026-06-17",
   "title": "A Big Shift in the AI Race",
@@ -7706,6 +8692,31 @@
   "mentioned": [],
   "url": "https://www.latent.space/p/satya-2026",
   "path": "transcripts/latent-space/2026-06-03 - Satya Nadella- No Priors x Latent Space Crossover Special at Microsoft Build.md"
+ },
+ {
+  "podcast": "latent-space",
+  "date": "2026-06-03",
+  "title": "Scaling Past Informal AI - Carina Hong, Axiom Math",
+  "guests": [
+   "Carina Hong"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:32:28",
+  "categories": [
+   "models",
+   "coding",
+   "funding-markets"
+  ],
+  "featured": [],
+  "mentioned": [
+   "recursive self-improvement",
+   "Claude",
+   "DeepSeek",
+   "OpenClaw"
+  ],
+  "url": "https://latent.space/p/axiom",
+  "path": "transcripts/latent-space/2026-06-03 - Scaling Past Informal AI - Carina Hong, Axiom Math.md"
  },
  {
   "podcast": "ai-daily-brief",
