@@ -1,6 +1,33 @@
 [
  {
   "podcast": "latent-space",
+  "date": "2026-12-26",
+  "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+  "guests": [
+   "Daniel Balsam"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:32:21",
+  "categories": [
+   "safety-security",
+   "agents",
+   "models",
+   "funding-markets"
+  ],
+  "featured": [],
+  "mentioned": [
+   "Perplexity",
+   "Hugging Face incident",
+   "agent harness",
+   "Claude",
+   "Pacing the Frontier"
+  ],
+  "url": "https://latent.space/p/goodfire-2",
+  "path": "transcripts/latent-space/2026-12-26 - Do AI Models Know When They’re Cheating- — Daniel Balsam, Goodfire CTO.md"
+ },
+ {
+  "podcast": "latent-space",
   "date": "2026-12-24",
   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
   "guests": [
