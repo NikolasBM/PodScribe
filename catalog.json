@@ -1,5 +1,65 @@
 [
  {
+  "podcast": "how-i-ai",
+  "date": "2026-12-28",
+  "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+  "guests": null,
+  "format": "interview",
+  "level": 2,
+  "length": "00:26:55",
+  "categories": [
+   "coding",
+   "work",
+   "design",
+   "agents"
+  ],
+  "featured": [
+   "Figma",
+   "Grok Build",
+   "Cursor"
+  ],
+  "mentioned": [
+   "Claude",
+   "Slack",
+   "OpenAI Codex"
+  ],
+  "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/Inside-Looms-AI-playbook-Codex--Cursor--and-tiny-teams-e3ue458",
+  "path": "transcripts/how-i-ai/2026-12-28 - Inside Loom’s AI playbook- Codex, Cursor, and tiny teams.md"
+ },
+ {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-27",
+  "title": "The 10 Most Important AI Stories of 2026",
+  "guests": null,
+  "format": "commentary",
+  "level": 1,
+  "length": "00:25:00",
+  "categories": [
+   "agents",
+   "safety-security",
+   "policy",
+   "funding-markets"
+  ],
+  "featured": [
+   "Anthropic",
+   "Pacing the Frontier",
+   "OpenAI",
+   "OpenClaw",
+   "Claude Fable"
+  ],
+  "mentioned": [
+   "Cursor",
+   "Meta Muse",
+   "Grok",
+   "Claude",
+   "Claude Mythos",
+   "Project Glasswing",
+   "open-weight models"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-27",
+  "path": "transcripts/ai-daily-brief/2026-12-27 - The 10 Most Important AI Stories of 2026.md"
+ },
+ {
   "podcast": "latent-space",
   "date": "2026-12-26",
   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
@@ -54,6 +114,34 @@
   ],
   "url": "https://latent.space/p/greptile",
   "path": "transcripts/latent-space/2026-12-24 - The Death of Human Code Review- — Greptile CEO Daksh Gupta.md"
+ },
+ {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-24",
+  "title": "6 Things to Build With AI Before 2027",
+  "guests": null,
+  "format": "interview",
+  "level": 2,
+  "length": "00:43:00",
+  "categories": [
+   "agents",
+   "coding",
+   "marketing",
+   "design"
+  ],
+  "featured": [
+   "Claude",
+   "agent harness"
+  ],
+  "mentioned": [
+   "ChatGPT",
+   "GPT-6",
+   "OpenAI Codex",
+   "Meta Muse",
+   "Claude Opus"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-24",
+  "path": "transcripts/ai-daily-brief/2026-12-24 - 6 Things to Build With AI Before 2027.md"
  },
  {
   "podcast": "how-i-ai",
