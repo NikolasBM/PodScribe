@@ -427,6 +427,7 @@ def fetch_substack(podcast, out_dir, since, until, limit, dry_run):
             print(f"no transcript yet: {date_str} {episode['title']}")
             missing += (date.today() - episode["date"]).days <= LOOKBACK_DAYS
             continue
+        body = strip_ads(body, podcast)
         title = clean_title(episode["title"])
         url = post.get("canonical_url") or post.get("url") or podcast["site"] + "/p/" + episode["slug"]
         guid = episode.get("guid") or f"substack:{episode['id']}"
