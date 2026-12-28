@@ -59,7 +59,8 @@ host = "Swyx"
 hosts = ["Swyx", "Alessio", "Vibhu", "Voiceover", "Sarah Guo", "Elad Gil"]
 # The captions files (since November 2026) include the sponsor reads; the older transcripts in the posts have none
 ad_start_cues = ["episode is brought to you by", "episode is also brought to you by", "episode is sponsored by",
-                 "that's sponsored by", "brings us to today's sponsor"]
+                 "that's sponsored by", "brings us to today's sponsor", "I want to thank our sponsors",
+                 "episode is made possible by"]
 ad_tail_cues = ["Thanks to Atlassian", "Thanks to Jira", "Thanks to Deepgram"]
 ad_sponsors = ["Deepgram", "Atlassian", "Jira"]
 
