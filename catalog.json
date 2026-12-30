@@ -1,5 +1,43 @@
 [
  {
+  "podcast": "latent-space",
+  "date": "2026-12-29",
+  "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+  "guests": [
+   "Kwindla Hultman Kramer"
+  ],
+  "format": "interview",
+  "level": 2,
+  "length": "01:15:53",
+  "categories": [
+   "models",
+   "agents",
+   "consumer",
+   "open-weights"
+  ],
+  "featured": [
+   "open-weight models"
+  ],
+  "mentioned": [
+   "Jev",
+   "Meta Muse",
+   "Claude",
+   "Claude Code",
+   "ChatGPT",
+   "Gemini",
+   "GPT Live",
+   "computer use",
+   "GPT-6",
+   "OpenClaw",
+   "Hermes Agent",
+   "Nvidia Nemotron",
+   "Gemma",
+   "OpenAI Codex"
+  ],
+  "url": "https://latent.space/p/dailygram",
+  "path": "transcripts/latent-space/2026-12-29 - The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram.md"
+ },
+ {
   "podcast": "how-i-ai",
   "date": "2026-12-28",
   "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
