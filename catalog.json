@@ -21,6 +21,28 @@
   "path": "transcripts/latent-space/2026-12-30 - How AI Agents are Transforming Healthcare - Dhruv Parthasarathy, Commure.md"
  },
  {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-30",
+  "title": "A 2027 AI Strategy Playbook for Your Team",
+  "guests": null,
+  "format": "interview",
+  "level": 1,
+  "length": "01:02:00",
+  "categories": [
+   "enterprise",
+   "work",
+   "agents",
+   "model-strategy"
+  ],
+  "featured": [],
+  "mentioned": [
+   "agent harness",
+   "multiplayer agents"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-30",
+  "path": "transcripts/ai-daily-brief/2026-12-30 - A 2027 AI Strategy Playbook for Your Team.md"
+ },
+ {
   "podcast": "latent-space",
   "date": "2026-12-29",
   "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
