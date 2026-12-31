@@ -1,6 +1,27 @@
 [
  {
   "podcast": "latent-space",
+  "date": "2026-12-30",
+  "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+  "guests": null,
+  "format": "interview",
+  "level": 1,
+  "length": "01:25:30",
+  "categories": [
+   "work",
+   "agents",
+   "enterprise"
+  ],
+  "featured": [],
+  "mentioned": [
+   "Claude",
+   "ChatGPT"
+  ],
+  "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
+  "path": "transcripts/latent-space/2026-12-30 - How AI Agents are Transforming Healthcare - Dhruv Parthasarathy, Commure.md"
+ },
+ {
+  "podcast": "latent-space",
   "date": "2026-12-29",
   "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
   "guests": [
@@ -36,6 +57,34 @@
   ],
   "url": "https://latent.space/p/dailygram",
   "path": "transcripts/latent-space/2026-12-29 - The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram.md"
+ },
+ {
+  "podcast": "ai-daily-brief",
+  "date": "2026-12-29",
+  "title": "How I Use AI Now vs. a Year Ago",
+  "guests": null,
+  "format": "commentary",
+  "level": 1,
+  "length": "00:28:00",
+  "categories": [
+   "agents",
+   "model-strategy",
+   "coding",
+   "consumer"
+  ],
+  "featured": [
+   "agent harness",
+   "Claude",
+   "Claude Code"
+  ],
+  "mentioned": [
+   "OpenAI Codex",
+   "OpenClaw",
+   "ChatGPT",
+   "multiplayer agents"
+  ],
+  "url": "https://aidailybrief.ai/e/2026-12-29",
+  "path": "transcripts/ai-daily-brief/2026-12-29 - How I Use AI Now vs. a Year Ago.md"
  },
  {
   "podcast": "how-i-ai",
