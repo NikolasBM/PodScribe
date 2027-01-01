@@ -1,6 +1,31 @@
 [
  {
   "podcast": "latent-space",
+  "date": "2026-12-31",
+  "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+  "guests": null,
+  "format": "interview",
+  "level": 1,
+  "length": "00:55:38",
+  "categories": [
+   "work",
+   "coding",
+   "agents"
+  ],
+  "featured": [],
+  "mentioned": [
+   "Slack",
+   "GPT-6",
+   "ChatGPT",
+   "Cursor",
+   "Claude",
+   "Jev"
+  ],
+  "url": "https://latent.space/p/2026-recap",
+  "path": "transcripts/latent-space/2026-12-31 - Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review).md"
+ },
+ {
+  "podcast": "latent-space",
   "date": "2026-12-30",
   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
   "guests": null,
